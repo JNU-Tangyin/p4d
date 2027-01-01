@@ -1,0 +1,8 @@
+﻿task,method,phase,time_seconds,hardware,notes
+classification,PYSR,single_fold_training,43.9601645,"Intel64 Family 6 Model 166 Stepping 0, GenuineIntel_8cores","5 epochs, single fold"
+classification,PYSR,estimated_full_training,439.60164499999996,"Intel64 Family 6 Model 166 Stepping 0, GenuineIntel_8cores",full config × 10 folds (estimated)
+classification,PYSR,inference_per_sample,0.00037920130999999986,"Intel64 Family 6 Model 166 Stepping 0, GenuineIntel_8cores",mean of 1000 iterations
+classification,GPLEARN,single_fold_training,353.35034759999996,"Intel64 Family 6 Model 166 Stepping 0, GenuineIntel_8cores","5 epochs, single fold"
+classification,GPLEARN,estimated_full_training,3533.503476,"Intel64 Family 6 Model 166 Stepping 0, GenuineIntel_8cores",full config × 10 folds (estimated)
+classification,GPLEARN,inference_per_sample,3.416864500006227e-05,"Intel64 Family 6 Model 166 Stepping 0, GenuineIntel_8cores",mean of 1000 iterations
+regression,LinearCalibration,training,0.012103400000000875,"Intel64 Family 6 Model 166 Stepping 0, GenuineIntel_8cores",fit on predictions

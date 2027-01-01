@@ -44,7 +44,6 @@ class SymbolicRegressionModel:
         np.random.seed(self.seed)
         import torch
         torch.manual_seed(self.seed)
-        import os # 导入os模块
         
         # 设置特征名称 - 使用极短名称避免长度限制
         if X_names is None:
@@ -56,11 +55,8 @@ class SymbolicRegressionModel:
                        "log", "exp", "sin", "cos", "tan", "n2", "sqrt", "abs"]
         
         # 设置监控器
-        save_path_training_curves = 'results/demo_curves.png' # 保持在results根目录
-        save_path_log = 'results/demo.log' # 保持在results根目录
-        
-        # 确保目录存在
-        os.makedirs('results', exist_ok=True)
+        save_path_training_curves = 'results/demo_curves.png'
+        save_path_log = 'results/demo.log'
         
         run_logger = lambda: monitoring.RunLogger(
             save_path=save_path_log, do_save=True)

@@ -43,6 +43,46 @@ DATASETS = {
             '工期提前数（天）': '工期提前',
             '当期车位对外每月租金（万元）': '车位租金'
         }
+    },
+    'investment_decision_regression': {
+        'name': '项目投资决策数据集（回归任务）',
+        'file_path': 'data/项目数据收集表v2.0.xlsx',
+        'target_column': '预期利润额（万元）',
+        'task_type': 'regression',
+        'header_row': 2,
+        'description': '投资决策回归任务，预测预期利润额',
+        'columns': {
+            '是否应投资该项目': '投资决定',
+            '去化期间物业管理费（万元）': '物业费',
+            '去化期间利息支出或沉没（万元）': '利息支出',
+            '当期商铺对外每月租金（万元）': '商铺租金',
+            '租赁时长（年）': '租赁时长',
+            '抵房总面积（㎡）': '抵房面积',
+            '持有物业的契税成本损失（万元）': '契税成本',
+            '未回流工程款（万元）': '未回流工程款',
+            '工期提前奖励（万元/天）': '工期奖励',
+            '抵房套数': '抵房套数',
+            '直接回流款项（万元）': '直接回流',
+            '工程回款比例（%）': '回款比例',
+            '基准收益利润额（万元）': '基准收益',
+            '预期利润额（万元）': '预期利润',
+            '当期经营贷款年化利率（%）': '贷款利率',
+            '完工年份': '完工年份',
+            '预期总成本（万元）': '预期成本',
+            '投标价格（万元）': '投标价格',
+            '实际合同价格（万元）': '合同价格',
+            '预期质量保证金（万元）': '质量保证金',
+            '预期利润率（%）': '预期利润率',
+            '质量保证金与工期奖励回收金额（万元）': '保证金回收',
+            '平均自销售价（元/㎡）': '平均售价',
+            '实收款项预估现金现值（万元）': '实收现值',
+            '抵扣单价（元/㎡）': '抵扣单价',
+            '当期行业基准收益率（%）': '基准收益率',
+            '预定工期（天）': '预定工期',
+            '去化时间（天）': '去化时间',
+            '工期提前数（天）': '工期提前',
+            '当期车位对外每月租金（万元）': '车位租金'
+        }
     }
 }
 
@@ -53,5 +93,27 @@ DEFAULT_DATASET = 'investment_decision'
 DATASET_ALIASES = {
     'investment': 'investment_decision',
     'decision': 'investment_decision',
-    'v2': 'investment_decision'
+    'v2': 'investment_decision',
+    'investment_regression': 'investment_decision_regression',
+    'profit_regression': 'investment_decision_regression',
+    'regression': 'investment_decision_regression'
 }
+
+def get_dataset_config(dataset_name):
+    """
+    获取数据集配置
+
+    Args:
+        dataset_name: str, 数据集名称或别名
+
+    Returns:
+        dict, 数据集配置
+    """
+    # 处理别名
+    if dataset_name in DATASET_ALIASES:
+        dataset_name = DATASET_ALIASES[dataset_name]
+
+    if dataset_name in DATASETS:
+        return DATASETS[dataset_name]
+    else:
+        raise ValueError(f"未知数据集: {dataset_name}")
