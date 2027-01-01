@@ -1,0 +1,11 @@
+﻿Model,Model_Size_Complexity,Global_Interpretability,Local_Explanation_Cost,Auditability_Traceability,Overall_Interpretability
+Linear Regression,0.05,1.0,0.05,1.0,0.9850000000000001
+Ridge Regression,0.05,1.0,0.05,1.0,0.9850000000000001
+Lasso Regression,0.05,1.0,0.05,1.0,0.9850000000000001
+Symbolic Regression (PySR),0.8798666388271061,1.0,0.05,1.0,0.9020133361172895
+Decision Tree,0.16666666666666666,0.75,0.2,0.75,0.7683333333333334
+Random Forest,0.2549866666666667,0.5,0.6,0.4,0.47450133333333333
+Gradient Boosting,0.16666666666666666,0.4,0.7,0.3,0.3933333333333334
+K-Nearest Neighbors,0.5,0.1,0.85,0.2,0.18
+Support Vector Machine,0.5,0.1,0.9,0.1,0.14
+Neural Network,0.7827832730767806,0.0,1.0,0.05,0.03672167269232193

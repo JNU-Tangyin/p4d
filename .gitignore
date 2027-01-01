@@ -207,3 +207,11 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Project-specific
+outputs/
+__pycache__/
+temp_*.py
+temp_old_*.py
+*.log
+results/temp_augmented_data_*.xlsx

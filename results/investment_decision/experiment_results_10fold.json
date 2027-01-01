@@ -1,0 +1,160 @@
+{
+  "n_repeats": 1,
+  "n_folds": 10,
+  "total_folds": 1,
+  "successful_folds": 1,
+  "failed_folds": 0,
+  "failed_fold_indices": [],
+  "best_expression": "complexity                                                      25\nloss                                                      0.004062\nequation         sin(sin(x0 / (1.7160429 - exp(sin((x4 / x0) / ...\nscore                                                     0.205318\nsympy_format     sin(sin(x0/(1.7160429 - exp(sin(x4/(x0*sin(-0....\nlambda_format    PySRFunction(X=>sin(sin(x0/(1.7160429 - exp(si...\nName: 17, dtype: object",
+  "best_fold": 1,
+  "task_type": "classification",
+  "summary_statistics": {
+    "f1_score": {
+      "mean": 0.9915966386554621,
+      "std": 0.0,
+      "median": 0.9915966386554621,
+      "min": 0.9915966386554621,
+      "max": 0.9915966386554621,
+      "count": 1.0
+    },
+    "precision": {
+      "mean": 0.9833333333333333,
+      "std": 0.0,
+      "median": 0.9833333333333333,
+      "min": 0.9833333333333333,
+      "max": 0.9833333333333333,
+      "count": 1.0
+    },
+    "recall": {
+      "mean": 1.0,
+      "std": 0.0,
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0,
+      "count": 1.0
+    },
+    "accuracy": {
+      "mean": 0.9859154929577465,
+      "std": 0.0,
+      "median": 0.9859154929577465,
+      "min": 0.9859154929577465,
+      "max": 0.9859154929577465,
+      "count": 1.0
+    },
+    "auc_score": {
+      "mean": 0.9943502824858756,
+      "std": 0.0,
+      "median": 0.9943502824858756,
+      "min": 0.9943502824858756,
+      "max": 0.9943502824858756,
+      "count": 1.0
+    },
+    "ks_score": {
+      "mean": 0.9322033898305084,
+      "std": 0.0,
+      "median": 0.9322033898305084,
+      "min": 0.9322033898305084,
+      "max": 0.9322033898305084,
+      "count": 1.0
+    }
+  },
+  "all_fold_results": [
+    {
+      "repeat": 1,
+      "fold": 2,
+      "global_fold": 2,
+      "expression": "complexity                                                      25\nloss                                                      0.004062\nequation         sin(sin(x0 / (1.7160429 - exp(sin((x4 / x0) / ...\nscore                                                     0.205318\nsympy_format     sin(sin(x0/(1.7160429 - exp(sin(x4/(x0*sin(-0....\nlambda_format    PySRFunction(X=>sin(sin(x0/(1.7160429 - exp(si...\nName: 17, dtype: object",
+      "train_metrics": {
+        "f1_score": 0.9980842911877394,
+        "precision": 0.9961759082217974,
+        "recall": 1.0,
+        "accuracy": 0.9968701095461658,
+        "confusion_matrix": [
+          [
+            116.0,
+            2.0
+          ],
+          [
+            0.0,
+            521.0
+          ]
+        ],
+        "auc_score": 0.999202966914994,
+        "ks_score": 0.9830508474576272,
+        "fpr": [
+          0.0,
+          1.0
+        ],
+        "tpr": [
+          0.0,
+          1.0
+        ],
+        "thresholds": [
+          0.0,
+          1.0
+        ]
+      },
+      "test_metrics": {
+        "f1_score": 0.9915966386554621,
+        "precision": 0.9833333333333333,
+        "recall": 1.0,
+        "accuracy": 0.9859154929577465,
+        "confusion_matrix": [
+          [
+            11.0,
+            1.0
+          ],
+          [
+            0.0,
+            59.0
+          ]
+        ],
+        "auc_score": 0.9943502824858756,
+        "ks_score": 0.9322033898305084,
+        "fpr": [
+          0.0,
+          1.0
+        ],
+        "tpr": [
+          0.0,
+          1.0
+        ],
+        "thresholds": [
+          0.0,
+          1.0
+        ],
+        "threshold_f1": 0.30000000000000004
+      },
+      "feature_mapping": {
+        "X0": {
+          "original_index": 8,
+          "feature_name": "抵房套数"
+        },
+        "X1": {
+          "original_index": 12,
+          "feature_name": "工程回款比例（%）"
+        },
+        "X2": {
+          "original_index": 14,
+          "feature_name": "去化期间利息支出或沉没（万元）"
+        },
+        "X3": {
+          "original_index": 19,
+          "feature_name": "工期提前数（天）"
+        },
+        "X4": {
+          "original_index": 22,
+          "feature_name": "当期商铺对外每月租金（万元）"
+        },
+        "X5": {
+          "original_index": 25,
+          "feature_name": "租赁时长（年）"
+        },
+        "X6": {
+          "original_index": 26,
+          "feature_name": "序号"
+        }
+      }
+    }
+  ]
+}
